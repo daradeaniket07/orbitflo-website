@@ -42,7 +42,6 @@ export default function AboutPage() {
           <div className="services-page-intro">
             <span className="eyebrow">{site.about.hero.eyebrow}</span>
             <h1>{heroTitle}</h1>
-            <p>{site.about.hero.intro}</p>
           </div>
         </div>
       </section>

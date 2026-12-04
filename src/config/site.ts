@@ -25,7 +25,6 @@ export const site = {
       eyebrow: "About",
       title: "A software engineer helping small and mid-sized businesses grow online.",
       namedTitle: "Hi, I'm {name}. A software engineer helping small and mid-sized businesses grow online.",
-      intro: "OrbitFlo is a digital studio built on one idea: your website, brand and marketing should work together to bring you customers.",
     },
     companyOverview: {
       title: "About Us",
