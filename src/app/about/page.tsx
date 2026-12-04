@@ -47,6 +47,27 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <section aria-labelledby="about-company-title" className="about-company-section section-pad">
+        <div className="container about-company-content">
+          <span className="eyebrow">{site.name}</span>
+          <h2 id="about-company-title">{site.about.companyOverview.title}</h2>
+          <p className="about-company-tagline">{site.about.companyOverview.tagline}</p>
+          <div className="about-company-copy">
+            {site.about.companyOverview.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+          </div>
+          <div className="about-mission-vision">
+            <article>
+              <h3>{site.about.companyOverview.missionLabel}</h3>
+              <p>{site.about.companyOverview.mission}</p>
+            </article>
+            <article>
+              <h3>{site.about.companyOverview.visionLabel}</h3>
+              <p>{site.about.companyOverview.vision}</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section aria-labelledby="about-founder-title" className="about-founder-section section-pad">
         <div className="container about-founder-grid">
           <div className="about-founder-visual">

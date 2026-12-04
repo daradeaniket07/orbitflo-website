@@ -80,7 +80,7 @@
 - Three-column responsive footer and floating on-brand WhatsApp button
 - Header and footer wordmark, app icons, multi-size favicon, and Organization logo/email/telephone metadata
 - Six service detail pages
-- About page content and founder visual fallback
+- About page company overview, mission/vision, and founder visual fallback; copy lives in `src/config/site.ts`
 - Site-wide metadata and structured data; indexing remains off by default
 - Root metadata, Open Graph defaults, Organization JSON-LD, sitemap, and robots
 - npm scripts for lint, type-check, build, and local development

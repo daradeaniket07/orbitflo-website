@@ -27,6 +27,20 @@ export const site = {
       namedTitle: "Hi, I'm {name}. A software engineer helping small and mid-sized businesses grow online.",
       intro: "OrbitFlo is a digital studio built on one idea: your website, brand and marketing should work together to bring you customers.",
     },
+    companyOverview: {
+      title: "About Us",
+      tagline: "Engineering Intelligence. Digital Innovation. Business Excellence.",
+      paragraphs: [
+        "At OrbitFlo, we are committed to delivering innovative engineering solutions and technology-driven services that help businesses improve efficiency, optimize costs, and accelerate product development.",
+        "We combine engineering expertise, manufacturing knowledge, and advanced software technologies to provide practical, reliable, and cost-effective solutions for the automotive, electrical, consumer products, and manufacturing industries.",
+        "Our services focus on engineering consulting, product cost estimation, should-cost analysis, manufacturing process optimization, digital engineering solutions, and customized software development.",
+        "We aim to bridge the gap between engineering and technology by developing smart digital tools and solutions that simplify complex industrial processes, improve decision-making, and drive business growth.",
+      ],
+      missionLabel: "Our Mission",
+      mission: "To empower industries with intelligent engineering solutions and innovative software that create measurable business value.",
+      visionLabel: "Our Vision",
+      vision: "To become a trusted global partner for engineering excellence, digital transformation, and cost optimization.",
+    },
     founder: {
       title: "Who's behind OrbitFlo",
       paragraphs: [
