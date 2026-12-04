@@ -13,7 +13,7 @@
 - `src/app/`: App Router pages, global styles, metadata routes
 - `src/config/site.ts`: central source for site identity, navigation, contact details, and page copy
 - `src/config/services.ts`: service descriptions, inclusions, and package content
-- `src/config/founder.ts`: founder name, role, photo, and brand-mark fallback
+- `src/config/founder.ts`: founder name, role, and optional photo
 - `src/config/business.ts`: service region, editable service-area list, and local SEO copy
 - `src/config/projects.ts`: shared Work and Home project data
 - `src/components/`: shared header, footer, contact form, project cards, and floating WhatsApp link
@@ -54,7 +54,7 @@
 - Home: hero, service descriptions, recent work, process steps, and closing CTA implemented
 - Services: service overview, six anchored sections, packages, and shared closing CTA implemented
 - Work / Case Studies: two config-driven project summaries implemented; optional case-study details and live URLs are pending
-- About: config-driven founder page implemented for Aniket Suresh Darade; photo remains empty, with the OrbitFlo mark as the visual fallback
+- About: company overview, Mission and Vision, and general company sections are config-driven; founder identity is included in Person structured data
 - Contact: contact methods and Web3Forms enquiry form implemented with validation, honeypot, package/service and referrer context; configure `ORBITFLO_FORM` in Vercel
 - Service detail SEO pages implemented for all six services, with config-driven FAQs, related links, JSON-LD, and sitemap entries
 - Home and Services include the config-driven Where We Work section; the footer includes the service-area line
@@ -80,7 +80,7 @@
 - Three-column responsive footer and floating on-brand WhatsApp button
 - Header and footer wordmark, app icons, multi-size favicon, and Organization logo/email/telephone metadata
 - Six service detail pages
-- About page company overview, mission/vision, and founder visual fallback; copy lives in `src/config/site.ts`
+- About page company overview, Mission, Vision, and remaining company sections; copy lives in `src/config/site.ts`
 - Site-wide metadata and structured data; indexing remains off by default
 - Root metadata, Open Graph defaults, Organization JSON-LD, sitemap, and robots
 - npm scripts for lint, type-check, build, and local development

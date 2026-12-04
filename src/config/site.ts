@@ -21,11 +21,6 @@ export const site = {
       title: "About | OrbitFlo",
       description: "OrbitFlo is a digital studio building websites, branding and growth systems for businesses that want to be found, trusted and chosen online.",
     },
-    hero: {
-      eyebrow: "About",
-      title: "A software engineer helping small and mid-sized businesses grow online.",
-      namedTitle: "Hi, I'm {name}. A software engineer helping small and mid-sized businesses grow online.",
-    },
     companyOverview: {
       title: "About Us",
       tagline: "Engineering Intelligence. Digital Innovation. Business Excellence.",
@@ -39,13 +34,6 @@ export const site = {
       mission: "To empower industries with intelligent engineering solutions and innovative software that create measurable business value.",
       visionLabel: "Our Vision",
       vision: "To become a trusted global partner for engineering excellence, digital transformation, and cost optimization.",
-    },
-    founder: {
-      title: "Who's behind OrbitFlo",
-      paragraphs: [
-        "I'm a software engineer, and I started OrbitFlo to help small and mid-sized businesses get a digital presence that works as hard as they do: a fast, well-built website, a brand that looks credible, and marketing that connects to it.",
-        "Because I come from an engineering background, I care about the parts you can't see: speed, security, clean code and sites that are easy to maintain. And because I run OrbitFlo myself, you deal directly with the person building your project, from the first conversation to launch and beyond.",
-      ],
     },
     expectations: {
       title: "What you can expect",

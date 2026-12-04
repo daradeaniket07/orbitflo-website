@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { ClosingCta } from "@/components/closing-cta";
 import { JsonLd } from "@/components/json-ld";
@@ -24,10 +23,6 @@ const personSchema = founder.name
   : undefined;
 
 export default function AboutPage() {
-  const heroTitle = founder.name
-    ? site.about.hero.namedTitle.replace("{name}", founder.firstName)
-    : site.about.hero.title;
-
   return (
     <main className="about-page" id="main-content">
       <JsonLd data={[
@@ -37,19 +32,9 @@ export default function AboutPage() {
         ]),
         ...(personSchema ? [personSchema] : []),
       ]} />
-      <section className="services-page-hero">
-        <div className="container">
-          <div className="services-page-intro">
-            <span className="eyebrow">{site.about.hero.eyebrow}</span>
-            <h1>{heroTitle}</h1>
-          </div>
-        </div>
-      </section>
-
       <section aria-labelledby="about-company-title" className="about-company-section section-pad">
         <div className="container about-company-content">
-          <span className="eyebrow">{site.name}</span>
-          <h2 id="about-company-title">{site.about.companyOverview.title}</h2>
+          <h1 id="about-company-title">{site.about.companyOverview.title}</h1>
           <p className="about-company-tagline">{site.about.companyOverview.tagline}</p>
           <div className="about-company-copy">
             {site.about.companyOverview.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
@@ -63,28 +48,6 @@ export default function AboutPage() {
               <h3>{site.about.companyOverview.visionLabel}</h3>
               <p>{site.about.companyOverview.vision}</p>
             </article>
-          </div>
-        </div>
-      </section>
-
-      <section aria-labelledby="about-founder-title" className="about-founder-section section-pad">
-        <div className="container about-founder-grid">
-          <div className="about-founder-visual">
-            {founder.photo ? (
-              <div className="about-photo-frame">
-                <Image alt={founder.name ? `${founder.name}, ${founder.role}` : `${site.name} founder`} className="about-founder-photo" fill sizes="(min-width: 900px) 40vw, 100vw" src={founder.photo} />
-              </div>
-            ) : (
-              <div className="about-mark-tile">
-                <Image alt={founder.markAlt} height={512} sizes="(min-width: 900px) 40vw, 100vw" src={founder.mark} width={512} />
-              </div>
-            )}
-            {founder.name && <p className="about-founder-caption">{founder.name}, {founder.role}</p>}
-          </div>
-          <div className="about-founder-copy">
-            <span className="eyebrow">{site.name}</span>
-            <h2 id="about-founder-title">{site.about.founder.title}</h2>
-            {site.about.founder.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           </div>
         </div>
       </section>
